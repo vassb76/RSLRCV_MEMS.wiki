@@ -1,0 +1,1 @@
+Vizsgafeladatnak egy testtömeg alapján működő automata száraz táp adagoló berendezés modelljét választottam. Az alapgondolat onnét eredt, hogy családon belül problémát szokott okozni, hogy éppen ki eteti a macskát, miért üres a tányérja, túl sok táp lett kiadagolva, stb. Az adagoló hasonlóan működne gyermekeim forgó lapátkerekes müzli adagoló berendezéséhez.
